@@ -1,5 +1,5 @@
 # Beyond Visual Understanding
-[Project page](https://river-zhang.github.io/bvu-bench/) · Zhejiang University
+[Project page](https://river-zhang.github.io/direct-visual-production/) · Zhejiang University
 
 This repository hosts the project website, research film, sampled stroke replays and results table. It does not contain the evaluation pipeline or manuscript sources.
 
